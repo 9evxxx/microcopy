@@ -1,6 +1,6 @@
 # Ukrainian
 
-Rules for Ukrainian interface text, by the 2019 spelling standard (Український правопис 2019) and current usage.
+Rules for Ukrainian interface text, by the 2019 spelling standard (Український правопис 2019) and current usage. The last section covers running text.
 
 ## Addressing the user: ти or ви
 
@@ -16,6 +16,7 @@ Rules for Ukrainian interface text, by the 2019 spelling standard (Україн�
 - **impersonal**: shortest and neutral. «Код надіслано», «Зміни збережено».
 - **я**: a character or assistant. Use it only if the voice file defines that character, and never alternate it with «ми».
 - The «-но/-то» forms («додано», «збережено», «відкрито») suit statuses and toasts under any choice.
+- A stored name comes in the nominative and won't decline, so build the phrase around it: «Велосипед у {ім’я}» → «У кого велосипед: {ім’я}».
 - For "app", prefer «застосунок»; «додаток» is common too. Pick one and keep it.
 
 ## Gender-neutral phrasing
@@ -121,3 +122,15 @@ Ukrainian usually takes more space than English. Check buttons, tabs and push ti
 ## Common interface words
 
 Get started — Почати · Next — Далі · Done — Готово · Skip — Пропустити · Cancel — Скасувати · Undo — Скасувати · Try again — Спробувати ще раз · Allow — Дозволити · Not now — Не зараз · Sign in — Увійти · Sign up — Зареєструватися · Log out — Вийти · Settings — Налаштування · Learn more — Докладніше · Got it — Зрозуміло · Account — акаунт or обліковий запис (pick one)
+
+## In longer text
+
+- **Verbs hidden in nouns.** «Здійснили перевірку» → «перевірили», «надаємо допомогу» → «допомагаємо». Nouns that name a thing stay: «навчання», «розклад».
+- **Named doer.** Give the sentence back to the one who acts: «Заявки розглядаються комісією» → «Заявки розглядає комісія». The «-но/-то» form takes no doer either: «Рішення ухвалено радою» → «Рада ухвалила рішення». Without a doer, «Рішення ухвалено» is fine.
+- **Active participles in -учий, -ючий, -ачий, -ячий.** «Працюючі батьки» → «батьки, які працюють», «діючі правила» → «чинні правила». Plain adjectives with the same ending stay: «гарячий», «блискучий», «терплячий».
+- **Genitive chains.** Unpack three or more in a row: «порядок оформлення повернення квитків» → «як повернути квитки».
+- **у / в.** «У» between consonants, at the start before a consonant, and always before в, ф and clusters like льв, св, тв, хв: «ліс у тумані», «живе у Львові». «В» between vowels and after a vowel before other consonants: «була в Одесі», «пішла в сад».
+- **і / й.** «Й» after a vowel: «Оля й Андрій», «мама й тато». «І» between consonants, in contrasts («дні і ночі») and before й, є, ї, ю, я: «Ольга і Юрій».
+- Don't rebuild a sentence for the sake of sound, and don't touch quotes or official names.
+- **Russisms of running text.** «Приймати участь» → «брати участь», «мова йде про» → «ідеться про», «так як» → «бо», «оскільки», «дякуючи підтримці» → «завдяки підтримці».
+- **Team slang** («зарелізили», «пофіксили», «таска») is fine in a team chat, a post for colleagues and the author's own blog. Clients and the general public get the plain word.

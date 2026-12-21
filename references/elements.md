@@ -2,6 +2,7 @@
 
 Guidance per interface element. Read only the section you need.
 Ukrainian examples use the ти form unless noted; switch to ви if the project uses it.
+The rules are the same for Russian: write the string by `russian.md` instead of translating the Ukrainian example word for word.
 
 ## Headings and body text
 

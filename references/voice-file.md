@@ -39,11 +39,13 @@ If the user agrees:
 - <trait>: <what it looks like in a string>, not <the failure next to it>
 
 ## Address
+<keep only the languages the product has>
 - Ukrainian: <ти | ви>
+- Russian: <ты | вы>
 - English: you
 
 ## The product speaks as
-<ми / we | impersonal | я / I (then name the character)>
+<ми / мы / we | impersonal | я / I (then name the character)>
 
 ## Words
 - Use: <the user's names for key things>

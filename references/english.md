@@ -1,6 +1,6 @@
 # English
 
-Rules for English interface text.
+Rules for English interface text. The last section covers running text.
 
 ## Case
 
@@ -80,3 +80,14 @@ Prefer the short, common word:
 - Link text says where it goes: "Read the subscription terms", not "click here".
 - Don't refer to color or position alone: "the red button", "the link on the right".
 - Avoid idioms if the text will be translated.
+
+## In longer text
+
+- **Verbs hidden in nouns.** "Carried out an inspection of the roof" → "inspected the roof", "made a decision to move" → "decided to move".
+- **Noun stacks.** With more than two nouns in a row, start from the last one and unpack: "winter road closure announcement procedure" → "how winter road closures are announced".
+- **Dangling modifiers.** An opening phrase describes the subject right after the comma: "Cycling to work, a pigeon hit Tom's helmet" → "As Tom cycled to work, a pigeon hit his helmet".
+- **Hedges.** One per claim, and only where the doubt is real: "It could possibly take around a week or so" → "It may take about a week". Don't delete a hedge that carries the author's actual uncertainty: "The bridge may close in May".
+- **Empty openings.** "There are three buses that stop here" → "Three buses stop here". "There is" stays when it introduces something new: "There's a bakery on the corner".
+- **Contractions.** Natural in posts, emails and help pages. Contracts, official notices and academic papers spell the words out. If the author never contracts, don't start.
+- **Latin shorthand.** "E.g." → "for example", "i.e." → "that is", unless the readers use it daily.
+- **Spelling and commas.** Keep the author's US or UK spelling and their choice on the serial comma. Make it consistent; don't convert it.
